@@ -9,11 +9,16 @@ This repository houses the Jupyter Notebooks, Python scripts, and mathematical s
 Here are the current simulations available in this repository:
 
 ### 1. The Winner's Curse (Game Theory & Adverse Selection)
-* **File:** [`winners_curse_simulation.ipynb`](winners_curse_simulation.ipynb)
-* **Article:** [Read the full blog post on hakanyardim.com](https://hakanyardim.com) *(Update this link once your post is live!)*
+* **File:** [`winnersCurse.ipynb`](winnersCurse.ipynb)
+* **Article:** [Read the full blog post on hakanyardim.com](https://hakanyardim.com/blog/winners-curse)
 * **Description:** A Python simulation proving the "Winner's Curse." It demonstrates why bidding on an item with a uniformly distributed unknown value guarantees a negative expected profit, even if a buyer is willing to pay you 1.5x its true worth. 
 
-*(More topics on Probability, Linearity of Expectation, and Markov Chains coming soon!)*
+### 2. The Pólya Urn (Probability, Martingales & Path Dependence)
+* **File:** [`polyaUrn.ipynb`](polyaUrn.ipynb)
+* **Article:** [Read the full blog post on hakanyardim.com](https://hakanyardim.com/blog/polya-urn)
+* **Description:** A reinforced urn where every draw makes that colour more likely next time. The simulation shows the paradox: the marginal probability stays pinned at exactly 1/2 forever — identical to a fair coin — yet the long-run fraction converges to Uniform(0, 1), so finishing 95% red is as likely as finishing 50/50. Also computes the 3-draw probabilities exactly to demonstrate exchangeability, and compares reinforcement strengths against a fair coin.
+
+*(More topics on Linearity of Expectation and Markov Chains coming soon!)*
 
 ## 🛠️ How to Use This Repo
 
